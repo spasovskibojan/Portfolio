@@ -1,169 +1,478 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <title>Bojan Spasovski | Full-Stack &amp; AI Engineer</title>
-    <meta name="description" content="Portfolio of Bojan Spasovski, Full-Stack &amp; AI Engineer building web applications with AI agents, RAG and LLM-powered features.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bojan Spasovski · Full-Stack AI Engineer</title>
+    <meta name="description" content="Full-stack AI engineer: LLM agents, RAG and local LLMs. Built a multi-agent email platform that answers 86.6% of emails automatically. Open to remote roles.">
+    <meta name="theme-color" content="#0a0e16">
+    <link rel="canonical" href="https://bojanspasovski.vercel.app/">
+
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Bojan Spasovski | Full-Stack &amp; AI Engineer">
-    <meta property="og:description" content="Portfolio of Bojan Spasovski, Full-Stack &amp; AI Engineer building web applications with AI agents, RAG and LLM-powered features.">
-    <meta property="og:url" content="https://spasovskibojan.github.io/Portfolio/">
-    <meta property="og:image" content="https://spasovskibojan.github.io/Portfolio/images/all/Profilna.jpeg">
-    <meta name="twitter:card" content="summary">
-    <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta property="og:title" content="Bojan Spasovski · Full-Stack AI Engineer">
+    <meta property="og:description" content="LLM agents, RAG and local LLMs in production. FastAPI, LangGraph, React. Open to remote roles.">
+    <meta property="og:url" content="https://bojanspasovski.vercel.app/">
+    <meta property="og:image" content="https://bojanspasovski.vercel.app/assets/img/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
-    <link rel="icon" href="images/all/favicon.ico" type="image/x-icon">
-</head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 
-<body>
-    <nav class="navbar" id="navbar">
-        <ul class="nav-left">
-            <li><a href="index.html">Bojan Spasovski</a></li>
-        </ul>
-        <ul class="nav-right">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="biography.html">Biography</a></li>
-            <li><a href="work.html">Work</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-        <div class="dropdown">
-            <button class="dropbtn"><i class="fas fa-bars"></i></button>
-            <div class="dropdown-content">
-                <a href="index.html">Home</a>
-                <a href="biography.html">Biography</a>
-                <a href="work.html">Work</a>
-                <a href="contact.html">Contact</a>
-            </div>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Bojan Spasovski",
+        "jobTitle": "Full-Stack AI Engineer",
+        "url": "https://bojanspasovski.vercel.app/",
+        "sameAs": [
+            "https://github.com/spasovskibojan",
+            "https://www.linkedin.com/in/bojan-spasovski-mk2004/"
+        ]
+    }
+    </script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <nav class="nav container" aria-label="Main">
+        <a class="logo" href="#top" aria-label="Bojan Spasovski, back to top">BS<span>.</span></a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+            <span></span><span></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a class="btn btn-small btn-primary" href="assets/Bojan_Spasovski_CV.pdf" download>Download CV</a>
         </div>
     </nav>
+</header>
 
-    <div class="space" id="top"> </div>
-    <section class="main-info">
-        <div class="main-left">
-            <img src="images/all/Profilna.jpeg" alt="Profile" width="100%">
-            <p>Bojan Spasovski</p>
-            <p>Full-Stack &amp; AI Engineer</p>
-            <p><a href="https://finki.ukim.mk/" target="_blank"><abbr title="FINKI">Faculty of Computer Science and
-                        Engineering</abbr></a></p>
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/bojan-spasovski-mk2004/" target="_blank"><i
-                        class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/spasovskibojan" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.facebook.com/bojan.spasovski04?locale=mk_MK" target="_blank"><i
-                        class="fab fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/spasovski_bojan/" target="_blank"><i
-                        class="fab fa-instagram"></i></a>
+<main id="main">
+
+    <section class="hero container">
+        <div class="hero-text">
+            <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to remote AI engineering roles · CET</p>
+            <h1>
+                <span class="hero-hi">Hi, I'm</span>
+                <span class="hero-name">Bojan Spasovski</span>
+            </h1>
+            <p class="hero-role">Full-Stack AI Engineer <span>·</span> LLM&nbsp;agents <span>·</span> RAG <span>·</span> local&nbsp;LLMs</p>
+            <p class="hero-lead">
+                I build AI products that real businesses rely on. At FinqUP I design how the agents reason in an AI
+                bookkeeping SaaS used by <strong>14 companies</strong>, built a multi-agent email platform with our product
+                owner that answers <strong>86.6% of emails</strong> without a person, and build the apps for an on-premise
+                appliance running fine-tuned local LLMs.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#projects">View my work</a>
+                <a class="btn btn-ghost" href="assets/Bojan_Spasovski_CV.pdf" download>Download CV</a>
             </div>
+            <ul class="hero-social" aria-label="Profiles">
+                <li><a href="https://github.com/spasovskibojan" target="_blank" rel="noopener">GitHub ↗</a></li>
+                <li><a href="https://www.linkedin.com/in/bojan-spasovski-mk2004/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+                <li><a href="mailto:bojan.business04@gmail.com">Email ↗</a></li>
+            </ul>
         </div>
-        <div class="main-right">
-            <div class="biography">
-                <h1>About Me</h1>
-                <p>Final-year Software Engineering and Information Systems student at FINKI. I build full-stack
-                    web applications with AI built in: AI agents and LLM-powered features,
-                    together with the backend, frontend and deployment that make them usable products. I work
-                    mostly with Python, FastAPI, Django, React and Docker. Open to full-stack and AI
-                    engineering roles, remote, hybrid or on-site in Skopje.</p>
+
+        <div class="trace" aria-labelledby="trace-title">
+            <div class="trace-head">
+                <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="trace-title" id="trace-title">EmailAuto · agent trace</span>
+                <span class="trace-tag">illustration</span>
             </div>
-            <section class="main-right-bottom">
-                <div class="interests">
-                    <h1>Interests</h1>
-                    <ul>
-                        <li>Full-Stack Web Development</li>
-                        <li>AI Agents & Automation</li>
-                        <li>RAG Systems</li>
-                        <li>System Architecture</li>
+            <div class="trace-tabs" role="tablist" aria-label="Example emails">
+                <button type="button" role="tab" aria-selected="true" data-scenario="routine">Routine email</button>
+                <button type="button" role="tab" aria-selected="false" data-scenario="sensitive">Sensitive email</button>
+            </div>
+            <div class="trace-body" role="tabpanel" aria-live="polite">
+                <p class="trace-mail"><span>Subject</span><strong id="trace-subject">Where is my invoice for November?</strong></p>
+                <ol class="trace-steps" id="trace-steps"></ol>
+            </div>
+            <p class="trace-foot">In automatic mode EmailAuto answers <strong>86.6%</strong> of emails. Sensitive ones wait for a person.</p>
+        </div>
+    </section>
+
+    <section class="stats container" aria-label="Key numbers">
+        <div class="stat"><strong>1.5+ yrs</strong><span>AI engineering at FinqUP</span></div>
+        <div class="stat"><strong>86.6%</strong><span>emails answered in automatic mode</span></div>
+        <div class="stat"><strong>14</strong><span>companies on the AI bookkeeping SaaS</span></div>
+        <div class="stat"><strong>11 min</strong><span>saved per invoice</span></div>
+        <div class="stat"><strong>9.19</strong><span>GPA out of 10 at FINKI</span></div>
+    </section>
+
+    <section class="section container" id="about">
+        <h2 class="section-title">About me</h2>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>
+                    I'm a full-stack AI engineer. For <em>1.5+ years at FinqUP</em> I've shipped LLM systems end to end:
+                    FastAPI services and background workers, the Angular or React UI on top, and the Docker and CI
+                    behind them.
+                </p>
+                <p>
+                    I focus on <em>where AI systems fail</em>: an answer should cite a source or refuse, sensitive cases
+                    go to a person, one tenant's data never reaches another, and every change is backed by evals and tests in CI.
+                </p>
+                <p>
+                    I'm in the final year of my BSc in Software Engineering at FINKI (GPA 9.19). I work with AI coding
+                    tools and stay accountable for every line I ship.
+                </p>
+            </div>
+            <figure class="portrait reveal">
+                <img src="assets/img/portrait.webp" width="480" height="480" alt="Portrait of Bojan Spasovski" loading="lazy">
+            </figure>
+        </div>
+
+        <h3 class="subhead">What I bring</h3>
+        <div class="bring-grid">
+            <article class="card reveal">
+                <h4>LLM agents in production</h4>
+                <p>Multi-agent pipelines (classify, reason, write) with automatic, semi-automatic and manual modes, running for real clients.</p>
+            </article>
+            <article class="card reveal">
+                <h4>RAG that cites or refuses</h4>
+                <p>Hybrid search (BM25 + dense), reranking experiments and answers grounded in the exact file, page and passage.</p>
+            </article>
+            <article class="card reveal">
+                <h4>Evals over guesswork</h4>
+                <p>Golden sets, RAGAS and Langfuse tracing decide which retrieval and prompt changes stay, not intuition.</p>
+            </article>
+            <article class="card reveal">
+                <h4>Local LLMs</h4>
+                <p>Moved a live product from the Gemini API to fine-tuned on-premise models: lower cost, about the same speed, client data stays on site.</p>
+            </article>
+            <article class="card reveal">
+                <h4>Safe by default</h4>
+                <p>JWT and role-based access, per-tenant data isolation, rate limiting and human-in-the-loop for sensitive cases.</p>
+            </article>
+            <article class="card reveal">
+                <h4>End-to-end ownership</h4>
+                <p>Schema to UI: FastAPI and Django REST, Angular and React, Docker, Kubernetes and GitHub Actions.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section container" id="experience">
+        <h2 class="section-title">Experience</h2>
+
+        <ol class="timeline">
+            <li class="job reveal">
+                <div class="job-head">
+                    <div>
+                        <h3>Full-Stack AI Engineer</h3>
+                        <p class="job-org">FinqUP <span>· AI products for businesses · Remote</span></p>
+                    </div>
+                    <p class="job-date">May 2025 – Present</p>
+                </div>
+
+                <ul class="job-points">
+                    <li>
+                        <strong>AI bookkeeping SaaS.</strong>
+                        I design how the agents reason: the steps that take an invoice or bank statement from vision-model
+                        extraction to a proposed journal entry, the prompts and structured output, and the accounting rules
+                        that check each entry balances before an accountant approves it. I also work full-stack on the live
+                        product, used by 14 companies and saving about 11 minutes per invoice.
+                    </li>
+                    <li>
+                        <strong>EmailAuto, built with our product owner.</strong>
+                        A multi-agent email platform: three LLM agents (classifier, reasoner, writer) sort incoming email and
+                        draft the replies. In automatic mode it answers 86.6% of emails without a person, saving about 5 minutes
+                        per email. A criticality score holds sensitive emails for a person, and each department has its
+                        own isolated RAG knowledge base.
+                    </li>
+                    <li>
+                        <strong>Backend and architecture.</strong>
+                        Six core FastAPI services with JWT and role-based access, a separate IMAP/SMTP worker and an
+                        Angular 17 frontend.
+                    </li>
+                    <li>
+                        <strong>On-premise LLMs.</strong>
+                        I build the applications and tools for an on-premise AI appliance with fine-tuned local LLMs, so
+                        client data stays on the client's own hardware. I switched EmailAuto from the Gemini API to these models:
+                        cost went down, speed stayed about the same, and all clients now use them.
+                    </li>
+                </ul>
+
+                <p class="promo">Joined as an AI Engineering Intern in May 2025 and was promoted to Full-Stack AI Engineer in Sep 2025.</p>
+
+                <ul class="tags" aria-label="Technologies">
+                    <li>Python</li><li>FastAPI</li><li>LLM agents</li><li>RAG</li><li>Local LLMs</li><li>Gemini API</li>
+                    <li>Angular 17</li><li>IMAP / SMTP</li><li>JWT</li>
+                </ul>
+            </li>
+
+            <li class="job reveal">
+                <div class="job-head">
+                    <div>
+                        <h3>Laboratory Teaching Assistant</h3>
+                        <p class="job-org">FINKI <span>· Ss. Cyril and Methodius University · Skopje</span></p>
+                    </div>
+                    <p class="job-date">2024 – 2026</p>
+                </div>
+                <ul class="job-points">
+                    <li>Taught computer science lab sessions and helped students with programming, web development and software engineering.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="duo">
+            <article class="card reveal">
+                <h3 class="card-title">Education</h3>
+                <dl class="facts">
+                    <dt>BSc Software Engineering &amp; Information Systems</dt>
+                    <dd>FINKI, Ss. Cyril and Methodius University, Skopje · 2023 – June 2027 · GPA 9.19 / 10 · final year</dd>
+                    <dt>Relevant courses</dt>
+                    <dd>Artificial Intelligence · Advanced Databases · Data Science</dd>
+                    <dt>Languages</dt>
+                    <dd>Macedonian (native) · English (professional, B2 certified)</dd>
+                </dl>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">How I work</h3>
+                <dl class="facts">
+                    <dt>Measure, don't guess</dt>
+                    <dd>Evals decide retrieval and prompt changes, even when the result goes against me, like DocuBrain's reranker.</dd>
+                    <dt>Fail safe</dt>
+                    <dd>When the model is unsure or the case is sensitive, a person decides.</dd>
+                    <dt>Own it end to end</dt>
+                    <dd>Schema to UI, Docker and CI. I work AI-assisted and I'm accountable for every line.</dd>
+                </dl>
+            </article>
+        </div>
+    </section>
+
+    <section class="section container" id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <article class="featured reveal">
+            <div class="featured-head">
+                <div>
+                    <h3>DocuBrain <span class="badge">Featured</span></h3>
+                    <p class="meta">RAG document assistant · Open source · CI green on GitHub Actions</p>
+                </div>
+                <div class="links">
+                    <a href="https://spasovskibojan.github.io/DocuBrain/" target="_blank" rel="noopener">Live demo ↗</a>
+                    <a href="https://github.com/spasovskibojan/DocuBrain" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://www.youtube.com/watch?v=r9romrPRgfE" target="_blank" rel="noopener">Demo video ↗</a>
+                </div>
+            </div>
+
+            <p class="featured-lead">
+                Chat with your PDFs and every answer cites the exact file, page and passage it came from. When the
+                documents don't contain the answer, DocuBrain refuses instead of guessing.
+            </p>
+
+            <ol class="flow" aria-label="DocuBrain pipeline">
+                <li><b>Upload PDF</b><small>FastAPI · JWT</small></li>
+                <li><b>Chunk &amp; index</b><small>file · page · passage</small></li>
+                <li><b>Hybrid retrieval</b><small>Qdrant + BM25 · RRF</small></li>
+                <li><b>LangGraph agent</b><small>answer or refuse</small></li>
+                <li><b>Cited answer</b><small>file · page · passage</small></li>
+            </ol>
+
+            <div class="featured-body">
+                <div>
+                    <div class="metrics">
+                        <div><strong>0.97</strong><span>Hit@1 hybrid vs 0.80 dense-only</span></div>
+                        <div><strong>30/30</strong><span>answers contain the expected fact</span></div>
+                        <div><strong>3/3</strong><span>unanswerable questions refused</span></div>
+                        <div><strong>35</strong><span>tests on real PostgreSQL in CI</span></div>
+                    </div>
+                    <ul class="checks">
+                        <li><strong>Retrieval measured, not assumed.</strong> I compared four retrieval strategies on a 33-question golden set and hybrid search won. The reranker lowered accuracy on this corpus, and I report that rather than hide it.</li>
+                        <li><strong>Error analysis.</strong> Even with the right passage retrieved, the model kept citing an older version of the contract. Grouping passages by file solved it, and since the RAGAS judge made the same mistake, I fixed its input as well.</li>
+                        <li><strong>Built to run.</strong> Per-user data isolation, JWT auth and rate limiting, every request traced in Langfuse, running on Docker and Kubernetes.</li>
                     </ul>
                 </div>
-                <div class="education">
-                    <h1>Education</h1>
-                    <ul>
-                        <li>
-                            <p class="Education-Head">BSc Software Engineering, 2023-</p>
-                            <p>FINKI, Skopje</p>
-                        </li>
-                        <li>
-                            <p class="Education-Head">High School Graduate, 2019-2023</p>
-                            <p>Vanco Prke, Vinica</p>
-                        </li>
-                    </ul>
+                <figure class="shot">
+                    <img src="assets/img/docubrain-chat.webp" width="1060" height="883" alt="DocuBrain chat answering a question about an invoice, with citations to the source PDF and page" loading="lazy">
+                </figure>
+            </div>
+
+            <ul class="tags" aria-label="Technologies">
+                <li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Qdrant</li><li>PostgreSQL</li><li>Redis</li>
+                <li>Langfuse</li><li>RAGAS</li><li>React</li><li>Docker</li><li>Kubernetes</li>
+            </ul>
+        </article>
+
+        <div class="project-grid">
+            <article class="project reveal">
+                <div class="project-head">
+                    <h3>Smart Routing App</h3>
+                    <div class="links">
+                        <a href="https://smart-routing-app-1.onrender.com/" target="_blank" rel="noopener">Live ↗</a>
+                        <a href="https://github.com/spasovskibojan/Smart-routing-app" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
                 </div>
-            </section>
+                <p class="meta">Full-stack · Used daily</p>
+                <p>A multi-stop route planner with <strong>29 users since launch</strong>, including 2 dispatchers who use it every day. Add stops on the map or by address, and travelling-salesman optimization finds the shortest order by car, bike or on foot.</p>
+                <ul class="checks">
+                    <li>Round trips and one-way routes with turn-by-turn directions</li>
+                    <li>JWT login, saved routes, CSV import and drag-to-adjust waypoints</li>
+                    <li>Frontend and API deployed separately, with managed PostgreSQL</li>
+                </ul>
+                <ul class="tags"><li>React 19</li><li>React Leaflet</li><li>Django REST</li><li>Simple JWT</li><li>PostgreSQL (Neon)</li><li>OpenRouteService</li></ul>
+            </article>
+
+            <article class="project reveal">
+                <div class="project-head">
+                    <h3>StockMind</h3>
+                    <div class="links">
+                        <a href="https://stockmind-web-7x89.onrender.com" target="_blank" rel="noopener">Live ↗</a>
+                        <a href="https://github.com/spasovskibojan/stockmind-ai" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                </div>
+                <p class="meta">Full-stack · AI / LLM</p>
+                <p>Store management for inventory, sales and suppliers with AI built in: product descriptions, daily insights, restock recommendations and a chat assistant with tool calling.</p>
+                <ul class="checks">
+                    <li>English and Macedonian UI with JWT auth</li>
+                    <li>Docker Compose locally, deployed on Render with Neon PostgreSQL</li>
+                </ul>
+                <p class="demo-login">Demo login: <code>demo</code> / <code>demo12345</code></p>
+                <ul class="tags"><li>Django</li><li>DRF</li><li>React</li><li>Vite</li><li>Groq (gpt-oss-120b)</li><li>PostgreSQL</li><li>Docker</li></ul>
+            </article>
+
+            <article class="project reveal">
+                <div class="project-head">
+                    <h3>CryptoAnalysis</h3>
+                    <div class="links">
+                        <a href="https://cryptoanalysis-web.onrender.com/" target="_blank" rel="noopener">Live ↗</a>
+                        <a href="https://github.com/spasovskibojan/CryptoAnalysis" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                </div>
+                <p class="meta">Distributed services · ML</p>
+                <p>A crypto market dashboard built on three separately deployed services: technical analysis, news sentiment and LSTM price prediction.</p>
+                <ul class="checks">
+                    <li>Fallbacks keep the dashboard working when external APIs rate-limit</li>
+                    <li>10+ cryptocurrencies, with charts from 1-minute to daily candles</li>
+                </ul>
+                <ul class="tags"><li>Python</li><li>Django</li><li>FastAPI</li><li>TensorFlow (LSTM)</li><li>NLP</li></ul>
+            </article>
+
+            <article class="project reveal">
+                <div class="project-head">
+                    <h3>Resume Career Platform</h3>
+                    <div class="links">
+                        <a href="https://resume-career-platform.streamlit.app/" target="_blank" rel="noopener">Live ↗</a>
+                        <a href="https://github.com/spasovskibojan/Resume-Career-Platform" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                </div>
+                <p class="meta">AI / LLM</p>
+                <p>AI resume analyzer and career coach: paste a resume and a job description to get a match score, missing keywords and interview questions for that role.</p>
+                <ul class="tags"><li>Python</li><li>Streamlit</li><li>Llama 3.3 70B</li><li>Groq</li></ul>
+            </article>
+
+            <article class="project reveal">
+                <div class="project-head">
+                    <h3>BioSecure Iris Recognition</h3>
+                    <div class="links">
+                        <a href="https://huggingface.co/spaces/bojan-spasovski/biosecure-iris-demo" target="_blank" rel="noopener">Demo ↗</a>
+                        <a href="https://github.com/spasovskibojan/BioSecure-Iris-Recognition-System" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                </div>
+                <p class="meta">Computer vision</p>
+                <p>Iris recognition for biometric login: Hough segmentation finds the iris, polar normalization unwraps it, and Gabor and LBP features are matched.</p>
+                <ul class="tags"><li>Python</li><li>OpenCV</li><li>Flask</li><li>Docker</li></ul>
+            </article>
+        </div>
+
+        <p class="note">Live demos run on free hosting tiers, so the first load can take up to a minute while the server wakes up.</p>
+    </section>
+
+    <section class="section container" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+            <article class="card reveal">
+                <h3 class="card-title">AI &amp; LLM</h3>
+                <ul class="chips"><li class="key">LLM agents</li><li class="key">LangGraph</li><li>LangChain</li><li class="key">RAG</li><li>Hybrid search (BM25 + dense)</li><li>Reranking</li><li class="key">Local LLMs</li><li>Gemini API</li><li>RAGAS</li><li>Langfuse</li></ul>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">Backend</h3>
+                <ul class="chips"><li class="key">FastAPI</li><li class="key">Django REST</li><li>Flask</li><li>REST</li><li>Background workers</li><li>IMAP / SMTP</li></ul>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">Languages</h3>
+                <ul class="chips"><li class="key">Python</li><li class="key">TypeScript</li><li>JavaScript</li><li>SQL</li><li>C#</li></ul>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">Data</h3>
+                <ul class="chips"><li class="key">PostgreSQL</li><li>Qdrant</li><li>Redis</li><li>Supabase</li></ul>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">Frontend</h3>
+                <ul class="chips"><li class="key">React</li><li>Angular 17</li><li>Vite</li></ul>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">DevOps &amp; quality</h3>
+                <ul class="chips"><li class="key">Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>pytest</li></ul>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">Security</h3>
+                <ul class="chips"><li>JWT</li><li>Role-based access</li><li>Data isolation</li><li>Rate limiting</li><li>Human-in-the-loop</li></ul>
+            </article>
+            <article class="card reveal">
+                <h3 class="card-title">ML &amp; vision</h3>
+                <ul class="chips"><li>TensorFlow (LSTM)</li><li>OpenCV</li></ul>
+            </article>
         </div>
     </section>
 
-    <section class="skills">
-        <h1>Skills</h1>
-        <div class="skillList">
-            <div class="py">
-                <i class="fab fa-python"></i>
-                <h2>Python</h2>
+    <section class="section container contact" id="contact">
+        <h2 class="section-title">Let's work together</h2>
+        <p class="contact-lead">
+            I'm looking for a remote full-stack AI engineering role in a team that ships LLM products.
+            The fastest way to reach me is email.
+        </p>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <span class="label">Email</span>
+                <a href="mailto:bojan.business04@gmail.com">bojan.business04@gmail.com</a>
+                <button class="copy-btn" type="button" data-copy="bojan.business04@gmail.com">Copy</button>
             </div>
-            <div class="react">
-                <i class="fab fa-react"></i>
-                <h2>React</h2>
+            <div class="contact-card">
+                <span class="label">Phone</span>
+                <a href="tel:+38976492044">+389 76 492 044</a>
             </div>
-            <div class="llm">
-                <i class="fas fa-brain"></i>
-                <h2>AI Agents</h2>
+            <div class="contact-card">
+                <span class="label">Location</span>
+                <span>Vinica, North Macedonia · remote (CET)</span>
             </div>
-            <div class="rag">
-                <i class="fas fa-search"></i>
-                <h2>RAG / LangGraph</h2>
-            </div>
-            <div class="django">
-                <i class="fas fa-server"></i>
-                <h2>Django / FastAPI</h2>
+            <div class="contact-card">
+                <span class="label">Profiles</span>
+                <span class="inline-links">
+                    <a href="https://www.linkedin.com/in/bojan-spasovski-mk2004/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                    <a href="https://github.com/spasovskibojan" target="_blank" rel="noopener">GitHub ↗</a>
+                </span>
             </div>
         </div>
-    </section>
 
-    <section id="contact">
-        <h1>Contact Me</h1>
-        <p>Let's discuss opportunities, projects, or potential collaborations.</p>
-        <form id="contact-form">
-            <div class="form-group">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" required>
-            </div>
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
-            </div>
-            <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
-            </div>
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
-            <button type="submit">Send</button>
-            <p id="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:bojan.business04@gmail.com">Email me</a>
+            <a class="btn btn-ghost" href="assets/Bojan_Spasovski_CV.pdf" download>Download CV</a>
+        </div>
     </section>
-    <section class="address">
-        <ul>
-            <li>
-                <i class="fas fa-map-marker-alt"></i>
-                <span>
-                    Vinica, Republic of Macedonia
-                </span>
-            </li>
-            <li>
-                <i class="far fa-envelope"></i>
-                <span>
-                    <a href="mailto:bojan.business04@gmail.com">bojan.business04@gmail.com</a>
-                </span>
-            </li>
-        </ul>
-    </section>
-    <a id="toTopArrow" href="#top"><i class="fas fa-chevron-up fa-2x"></i></a>
-    <footer>
-        <p>&copy; <span id="currentYear"></span> Bojan Spasovski. All rights reserved.</p>
-    </footer>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Bojan Spasovski</p>
+        <a href="#top">Back to top ↑</a>
+    </div>
+</footer>
+
+<script src="js/main.js" defer></script>
 </body>
-<script src="script.js"></script>
-
 </html>
