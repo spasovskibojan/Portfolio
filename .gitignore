@@ -1,3 +1,6 @@
 .idea/
 .claude/
 images/screenshots/
+
+.vercel
+.env*
