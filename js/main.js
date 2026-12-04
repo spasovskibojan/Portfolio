@@ -103,7 +103,7 @@ const TRACE_SCENARIOS = {
         steps: [
             { agent: "classifier", detail: "billing question → Finance" },
             { agent: "reasoner", detail: "searched Finance knowledge base · 2 sources" },
-            { agent: "criticality", detail: "0.12 · low" },
+            { agent: "risk", detail: "0.12 · low" },
             { agent: "writer", detail: "reply drafted, sources attached" },
             { agent: "mode", detail: "automatic · reply sent ✓", status: "ok" },
         ],
@@ -113,7 +113,7 @@ const TRACE_SCENARIOS = {
         steps: [
             { agent: "classifier", detail: "complaint → Finance" },
             { agent: "reasoner", detail: "searched Finance knowledge base · 1 source" },
-            { agent: "criticality", detail: "0.86 · high" },
+            { agent: "risk", detail: "0.86 · high" },
             { agent: "writer", detail: "draft prepared for review" },
             { agent: "mode", detail: "held for a person ⏸", status: "held" },
         ],

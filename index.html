@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Bojan Spasovski · Full-Stack AI Engineer</title>
-    <meta name="description" content="Full-stack AI engineer: LLM agents, RAG and local LLMs. Built a multi-agent email platform that answers 86.6% of emails automatically. Open to remote roles.">
+    <meta name="description" content="Full-stack AI engineer: LLM agents, RAG and local LLMs in production for business clients. Open to remote roles.">
     <meta name="theme-color" content="#0a0e16">
     <link rel="canonical" href="https://bojanspasovski.vercel.app/">
 
@@ -70,10 +70,9 @@
             </h1>
             <p class="hero-role">Full-Stack AI Engineer <span>·</span> LLM&nbsp;agents <span>·</span> RAG <span>·</span> local&nbsp;LLMs</p>
             <p class="hero-lead">
-                I build AI products that real businesses rely on. At FinqUP I designed the AI architecture of an AI
-                bookkeeping SaaS used by <strong>14 companies</strong>, built a multi-agent email platform with our product
-                owner that answers <strong>86.6% of emails</strong> without a person, and build the apps for an on-premise
-                appliance running fine-tuned local LLMs.
+                I build AI products that real businesses rely on: <strong>document-processing agents</strong> for
+                accounting firms, <strong>multi-agent email automation</strong> that keeps a person in the loop for
+                sensitive cases, and apps for <strong>fine-tuned local LLMs</strong> that keep client data on-premise.
             </p>
             <div class="hero-actions">
                 <a class="btn btn-primary" href="#projects">View my work</a>
@@ -89,7 +88,7 @@
         <div class="trace" aria-labelledby="trace-title">
             <div class="trace-head">
                 <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                <span class="trace-title" id="trace-title">EmailAuto · agent trace</span>
+                <span class="trace-title" id="trace-title">Email agents · trace</span>
                 <span class="trace-tag">illustration</span>
             </div>
             <div class="trace-tabs" role="tablist" aria-label="Example emails">
@@ -100,15 +99,15 @@
                 <p class="trace-mail"><span>Subject</span><strong id="trace-subject">Where is my invoice for November?</strong></p>
                 <ol class="trace-steps" id="trace-steps"></ol>
             </div>
-            <p class="trace-foot">In automatic mode EmailAuto answers <strong>86.6%</strong> of emails. Sensitive ones wait for a person.</p>
+            <p class="trace-foot">Routine emails get a reply <strong>automatically</strong>. Sensitive ones wait for a person.</p>
         </div>
     </section>
 
     <section class="stats container" aria-label="Key numbers">
-        <div class="stat"><strong>1.5+ yrs</strong><span>AI engineering at FinqUP</span></div>
-        <div class="stat"><strong>86.6%</strong><span>emails answered in automatic mode</span></div>
-        <div class="stat"><strong>14</strong><span>companies on the AI bookkeeping SaaS</span></div>
-        <div class="stat"><strong>4 min</strong><span>saved per invoice</span></div>
+        <div class="stat"><strong>1.5+ yrs</strong><span>shipping LLM systems to production</span></div>
+        <div class="stat"><strong>4 mo</strong><span>from intern to full-stack AI engineer</span></div>
+        <div class="stat"><strong>0.97</strong><span>Hit@1 with hybrid retrieval in DocuBrain</span></div>
+        <div class="stat"><strong>29</strong><span>users on my route planner</span></div>
         <div class="stat"><strong>9.19</strong><span>GPA out of 10 at FINKI</span></div>
     </section>
 
@@ -117,7 +116,7 @@
         <div class="about-grid">
             <div class="about-text reveal">
                 <p>
-                    I'm a full-stack AI engineer. For <em>1.5+ years at FinqUP</em> I've shipped LLM systems end to end:
+                    I'm a full-stack AI engineer. For <em>1.5+ years</em> I've shipped LLM systems to production end to end:
                     FastAPI services and background workers, the Angular or React UI on top, and the Docker and CI
                     behind them.
                 </p>
@@ -179,29 +178,29 @@
 
                 <ul class="job-points">
                     <li>
-                        <strong>AI bookkeeping SaaS.</strong>
+                        <strong>Document-processing agents for accounting firms.</strong>
                         I designed the full AI architecture: documents are routed, read and checked, agents choose the
                         accounts and VAT and draft the journal entry, an accountant approves it, and the system learns from
-                        every correction. I also work full-stack on the live product, used by 14 companies and saving about
-                        4 minutes per invoice.
+                        every correction. I traced most wrong account choices to one oversized prompt and split it into small
+                        focused steps that use each client's own booking history as evidence. I also work full-stack on the
+                        live product, used by paying business clients.
                     </li>
                     <li>
-                        <strong>EmailAuto, built with our product owner.</strong>
-                        A multi-agent email platform: three LLM agents (classifier, reasoner, writer) sort incoming email and
-                        draft the replies. In automatic mode it answers 86.6% of emails without a person, saving about 5 minutes
-                        per email. A criticality score holds sensitive emails for a person, and each department has its
-                        own isolated RAG knowledge base.
+                        <strong>Multi-agent email automation, built with our product owner.</strong>
+                        Classifier, reasoner and writer agents sort incoming email and draft the replies. In automatic mode
+                        most routine emails are answered without a person. A risk score holds sensitive emails for a person,
+                        and each department has its own isolated RAG knowledge base.
                     </li>
                     <li>
                         <strong>Backend and architecture.</strong>
-                        Six core FastAPI services with JWT and role-based access, a separate IMAP/SMTP worker and an
+                        FastAPI services with JWT and role-based access, a separate IMAP/SMTP worker and an
                         Angular 17 frontend.
                     </li>
                     <li>
                         <strong>On-premise LLMs.</strong>
-                        I build the applications and tools for an on-premise AI appliance with fine-tuned local LLMs, so
-                        client data stays on the client's own hardware. I switched EmailAuto from the Gemini API to these models:
-                        cost went down, speed stayed about the same, and all clients now use them.
+                        I build the applications and tools for on-premise deployments of fine-tuned local LLMs, so
+                        client data stays on the client's own hardware. I moved a live multi-agent product from the Gemini API
+                        to these models: cost went down, speed stayed about the same, and all its clients now use them.
                     </li>
                 </ul>
 
