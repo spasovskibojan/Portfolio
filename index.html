@@ -99,16 +99,16 @@
                 <p class="trace-mail"><span>Subject</span><strong id="trace-subject">Where is my invoice for November?</strong></p>
                 <ol class="trace-steps" id="trace-steps"></ol>
             </div>
-            <p class="trace-foot">Routine emails get a reply <strong>automatically</strong>. Sensitive ones wait for a person.</p>
+            <p class="trace-foot">In automatic mode <strong>86.6%</strong> of emails get a reply without a person. Sensitive ones wait for a person.</p>
         </div>
     </section>
 
     <section class="stats container" aria-label="Key numbers">
         <div class="stat"><strong>1.5+ yrs</strong><span>shipping LLM systems to production</span></div>
-        <div class="stat"><strong>4 mo</strong><span>from intern to full-stack AI engineer</span></div>
+        <div class="stat"><strong>10+</strong><span>companies use the bookkeeping AI I architected</span></div>
+        <div class="stat"><strong>86.6%</strong><span>of emails answered automatically</span></div>
+        <div class="stat"><strong>4 min</strong><span>saved per invoice</span></div>
         <div class="stat"><strong>0.97</strong><span>Hit@1 with hybrid retrieval in DocuBrain</span></div>
-        <div class="stat"><strong>29</strong><span>users on my route planner</span></div>
-        <div class="stat"><strong>9.19</strong><span>GPA out of 10 at FINKI</span></div>
     </section>
 
     <section class="section container" id="about">
@@ -181,19 +181,21 @@
                         <strong>Document-processing agents for accounting firms.</strong>
                         I designed the full AI architecture: documents are routed, read and checked, agents choose the
                         accounts and VAT and draft the journal entry, an accountant approves it, and the system learns from
-                        every correction. I traced most wrong account choices to one oversized prompt and split it into small
-                        focused steps that use each client's own booking history as evidence. I also work full-stack on the
-                        live product, used by paying business clients.
+                        every correction. I measured that account choice caused 21 of 24 misses. A check showed that the client's most-used VAT
+                        account matches the accountants on 652 of 664 lines, so I split one oversized prompt into four focused
+                        steps that use each client's booking history as evidence. I also work full-stack on the live product,
+                        used by 10+ companies and saving about 4 minutes per invoice.
                     </li>
                     <li>
-                        <strong>Multi-agent email automation, built with our product owner.</strong>
-                        Classifier, reasoner and writer agents sort incoming email and draft the replies. In automatic mode
-                        most routine emails are answered without a person. A risk score holds sensitive emails for a person,
-                        and each department has its own isolated RAG knowledge base.
+                        <strong>Multi-agent email automation, built on my own.</strong>
+                        I built it from the product owner's requirements: classifier, reasoner and writer agents sort incoming
+                        email and draft the replies. In automatic mode it answers 86.6% of emails without a person, saving about
+                        5 minutes per typical short-to-medium email. A risk score holds sensitive emails for a person, and each
+                        department has its own isolated RAG knowledge base.
                     </li>
                     <li>
                         <strong>Backend and architecture.</strong>
-                        FastAPI services with JWT and role-based access, a separate IMAP/SMTP worker and an
+                        Six FastAPI services with JWT and role-based access, a separate IMAP/SMTP worker and an
                         Angular 17 frontend.
                     </li>
                     <li>
@@ -204,7 +206,6 @@
                     </li>
                 </ul>
 
-                <p class="promo">Joined as an AI Engineering Intern in May 2025 and was promoted to Full-Stack AI Engineer in Sep 2025.</p>
 
                 <ul class="tags" aria-label="Technologies">
                     <li>Python</li><li>FastAPI</li><li>LLM agents</li><li>RAG</li><li>Local LLMs</li><li>Gemini API</li>
