@@ -110,7 +110,7 @@
         <div class="stat"><strong>10+</strong><span>companies use the bookkeeping AI I architected</span></div>
         <div class="stat"><strong>86.6%</strong><span>of emails answered automatically</span></div>
         <div class="stat"><strong>4 min</strong><span>saved per invoice</span></div>
-        <div class="stat"><strong>0.97</strong><span>Hit@1 with hybrid retrieval in DocuBrain</span></div>
+        <div class="stat"><strong>0.97</strong><span>Hit@1 of hybrid search in DocuBrain, before reranking</span></div>
     </section>
 
     <section class="section container" id="about">
@@ -272,7 +272,7 @@
             </div>
 
             <p class="featured-lead">
-                Chat with your PDFs and every answer cites the exact file, page and passage it came from. When the
+                Chat with your PDFs and get answers that cite the exact file, page and passage they came from. When the
                 documents don't contain the answer, DocuBrain refuses instead of guessing.
             </p>
 
@@ -287,15 +287,15 @@
             <div class="featured-body">
                 <div>
                     <div class="metrics">
-                        <div><strong>0.97</strong><span>Hit@1 hybrid vs 0.80 dense-only</span></div>
+                        <div><strong>0.97</strong><span>Hit@1 hybrid vs 0.80 dense-only, before reranking</span></div>
                         <div><strong>30/30</strong><span>answers contain the expected fact</span></div>
                         <div><strong>3/3</strong><span>unanswerable questions refused</span></div>
-                        <div><strong>35</strong><span>tests on real PostgreSQL in CI</span></div>
+                        <div><strong>112</strong><span>tests on real PostgreSQL in CI</span></div>
                     </div>
                     <ul class="checks">
-                        <li><strong>Retrieval measured, not assumed.</strong> I compared four retrieval strategies on a 33-question golden set and hybrid search won. The reranker lowered accuracy on this corpus, and I report that rather than hide it.</li>
-                        <li><strong>Error analysis.</strong> Even with the right passage retrieved, the model kept citing an older version of the contract. Grouping passages by file solved it, and since the RAGAS judge made the same mistake, I fixed its input as well.</li>
-                        <li><strong>Built to run.</strong> Per-user data isolation, JWT auth and rate limiting, every request traced in Langfuse, running on Docker and Kubernetes.</li>
+                        <li><strong>Retrieval measured, not assumed.</strong> I compared four retrieval strategies on the 30 answerable questions of a 33-question golden set and hybrid search won. The reranker, which the app still uses, lowered Hit@1 to 0.83 on this small corpus, but the right passage was always in the top 8 the model receives.</li>
+                        <li><strong>Error analysis.</strong> Even with the right passage retrieved, the model answered with a value from the wrong version of the contract. Grouping passages by file solved it, and since the RAGAS judge couldn't tell the versions apart either, I fixed its input as well.</li>
+                        <li><strong>Built to run.</strong> Per-user data isolation, JWT auth and rate limiting, every AI request traced in Langfuse, running on Docker and Kubernetes.</li>
                     </ul>
                 </div>
                 <figure class="shot">
@@ -358,7 +358,7 @@
                 <p>A crypto market dashboard built on three separately deployed services: technical analysis, news sentiment and LSTM price prediction.</p>
                 <ul class="checks">
                     <li>Fallbacks keep the dashboard working when external APIs rate-limit</li>
-                    <li>10+ cryptocurrencies, with charts from 1-minute to daily candles</li>
+                    <li>10 cryptocurrencies, with 1-month, 1-year and full-history charts</li>
                 </ul>
                 <ul class="tags"><li>Python</li><li>Django</li><li>FastAPI</li><li>TensorFlow (LSTM)</li><li>NLP</li></ul>
             </article>
