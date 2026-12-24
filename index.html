@@ -290,7 +290,7 @@
                         <div><strong>0.97</strong><span>Hit@1 hybrid vs 0.80 dense-only, before reranking</span></div>
                         <div><strong>30/30</strong><span>answers contain the expected fact</span></div>
                         <div><strong>3/3</strong><span>unanswerable questions refused</span></div>
-                        <div><strong>112</strong><span>tests on real PostgreSQL in CI</span></div>
+                        <div><strong>128</strong><span>tests on real PostgreSQL in CI</span></div>
                     </div>
                     <ul class="checks">
                         <li><strong>Retrieval measured, not assumed.</strong> I compared four retrieval strategies on the 30 answerable questions of a 33-question golden set and hybrid search won. The reranker, which the app still uses, lowered Hit@1 to 0.83 on this small corpus, but the right passage was always in the top 8 the model receives.</li>
